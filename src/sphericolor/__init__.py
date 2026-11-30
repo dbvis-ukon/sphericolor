@@ -4,5 +4,4 @@ from .api import from_distance_matrix, from_latlon
 from .result import ColorMapping, Diagnostics
 
 __all__ = ["ColorMapping", "Diagnostics", "from_distance_matrix", "from_latlon"]
-__version__ = "0.2.0"
-
+__version__ = "0.2.1"

@@ -21,7 +21,7 @@ where color similarity helps reveal geographic proximity across different visual
 pip install sphericolor
 ```
 
-SpheriColor supports Python 3.10 through 3.13.
+SpheriColor supports Python 3.10 through 3.15.
 
 ## Geographic coordinates
 
